@@ -1,0 +1,6186 @@
+test_cases:
+-   connected: true
+    device_id: '000'
+    expected: 142
+    reading: 142
+    sensor_type: 0
+-   connected: true
+    device_id: '001'
+    expected: -42
+    reading: -42
+    sensor_type: 1
+-   connected: false
+    device_id: '002'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '003'
+    expected_error:
+    - ConnectionError
+    reading: -21
+    sensor_type: 1
+-   connected: true
+    device_id: '004'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '005'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '006'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '007'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: 008
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: 009
+    expected_error:
+    - ConnectionError
+    reading: -25
+    sensor_type: 0
+-   connected: true
+    device_id: '010'
+    expected: 45
+    reading: 45
+    sensor_type: 1
+-   connected: false
+    device_id: '011'
+    expected_error:
+    - ConnectionError
+    reading: 4
+    sensor_type: 0
+-   connected: false
+    device_id: '012'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 155
+    sensor_type: 0
+-   connected: false
+    device_id: '013'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '014'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '015'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '016'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '017'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: 018
+    expected_error:
+    - ValueError
+    reading: -88
+    sensor_type: 1
+-   connected: true
+    device_id: 019
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '020'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '021'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '022'
+    expected_error:
+    - ConnectionError
+    reading: 96
+    sensor_type: 0
+-   connected: true
+    device_id: '023'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '024'
+    expected: 140
+    reading: 140
+    sensor_type: 0
+-   connected: false
+    device_id: '025'
+    expected_error:
+    - ConnectionError
+    reading: 93
+    sensor_type: 1
+-   connected: true
+    device_id: '026'
+    expected: 65
+    reading: 65
+    sensor_type: 1
+-   connected: false
+    device_id: '027'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: 028
+    expected_error:
+    - ConnectionError
+    reading: 143
+    sensor_type: 1
+-   connected: true
+    device_id: 029
+    expected: 38
+    reading: 38
+    sensor_type: 1
+-   connected: true
+    device_id: '030'
+    expected_error:
+    - ValueError
+    reading: -100
+    sensor_type: 1
+-   connected: false
+    device_id: '031'
+    expected_error:
+    - ConnectionError
+    reading: 18
+    sensor_type: 0
+-   connected: true
+    device_id: '032'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '033'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '034'
+    expected: 87
+    reading: 87
+    sensor_type: 0
+-   connected: false
+    device_id: '035'
+    expected_error:
+    - ConnectionError
+    reading: -49
+    sensor_type: 0
+-   connected: true
+    device_id: '036'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '037'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: 038
+    expected_error:
+    - ConnectionError
+    reading: -45
+    sensor_type: 1
+-   connected: false
+    device_id: 039
+    expected_error:
+    - ConnectionError
+    reading: 75
+    sensor_type: 1
+-   connected: false
+    device_id: '040'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '041'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '042'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '043'
+    expected_error:
+    - ConnectionError
+    reading: 130
+    sensor_type: 0
+-   connected: false
+    device_id: '044'
+    expected_error:
+    - ConnectionError
+    reading: 109
+    sensor_type: 1
+-   connected: true
+    device_id: '045'
+    expected: 8
+    reading: 8
+    sensor_type: 0
+-   connected: true
+    device_id: '046'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '047'
+    expected: 105
+    reading: 105
+    sensor_type: 0
+-   connected: true
+    device_id: 048
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: 049
+    expected: 89
+    reading: 89
+    sensor_type: 0
+-   connected: false
+    device_id: '050'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '051'
+    expected_error:
+    - ConnectionError
+    reading: 139
+    sensor_type: 0
+-   connected: false
+    device_id: '052'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 197
+    sensor_type: 1
+-   connected: false
+    device_id: '053'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '054'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 154
+    sensor_type: 1
+-   connected: true
+    device_id: '055'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '056'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '057'
+    expected: -43
+    reading: -43
+    sensor_type: 1
+-   connected: false
+    device_id: 058
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: 059
+    expected_error:
+    - ConnectionError
+    reading: -18
+    sensor_type: 0
+-   connected: true
+    device_id: '060'
+    expected: 31
+    reading: 31
+    sensor_type: 1
+-   connected: true
+    device_id: '061'
+    expected: 24
+    reading: 24
+    sensor_type: 0
+-   connected: false
+    device_id: '062'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '063'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '064'
+    expected: 147
+    reading: 147
+    sensor_type: 0
+-   connected: true
+    device_id: '065'
+    expected: -25
+    reading: -25
+    sensor_type: 1
+-   connected: true
+    device_id: '066'
+    expected_error:
+    - ValueError
+    reading: -65
+    sensor_type: 0
+-   connected: false
+    device_id: '067'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: 068
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: 069
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '070'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -54
+    sensor_type: 0
+-   connected: false
+    device_id: '071'
+    expected_error:
+    - ConnectionError
+    reading: 90
+    sensor_type: 0
+-   connected: false
+    device_id: '072'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '073'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '074'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '075'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '076'
+    expected: 64
+    reading: 64
+    sensor_type: 1
+-   connected: false
+    device_id: '077'
+    expected_error:
+    - ConnectionError
+    reading: 148
+    sensor_type: 0
+-   connected: false
+    device_id: 078
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 177
+    sensor_type: 1
+-   connected: false
+    device_id: 079
+    expected_error:
+    - ConnectionError
+    reading: -30
+    sensor_type: 0
+-   connected: false
+    device_id: 080
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: 081
+    expected: 14
+    reading: 14
+    sensor_type: 1
+-   connected: true
+    device_id: 082
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: 083
+    expected: 138
+    reading: 138
+    sensor_type: 0
+-   connected: false
+    device_id: 084
+    expected_error:
+    - ConnectionError
+    reading: 30
+    sensor_type: 0
+-   connected: false
+    device_id: 085
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 188
+    sensor_type: 1
+-   connected: false
+    device_id: 086
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -99
+    sensor_type: 0
+-   connected: true
+    device_id: 087
+    expected: -2
+    reading: -2
+    sensor_type: 1
+-   connected: false
+    device_id: 088
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: 089
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: 090
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: 091
+    expected_error:
+    - ConnectionError
+    reading: 78
+    sensor_type: 1
+-   connected: true
+    device_id: 092
+    expected: -32
+    reading: -32
+    sensor_type: 1
+-   connected: true
+    device_id: 093
+    expected: -9
+    reading: -9
+    sensor_type: 0
+-   connected: false
+    device_id: 094
+    expected_error:
+    - ConnectionError
+    reading: 21
+    sensor_type: 0
+-   connected: true
+    device_id: 095
+    expected: 41
+    reading: 41
+    sensor_type: 1
+-   connected: false
+    device_id: 096
+    expected_error:
+    - ConnectionError
+    reading: -10
+    sensor_type: 0
+-   connected: false
+    device_id: 097
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -95
+    sensor_type: 0
+-   connected: true
+    device_id: 098
+    expected: 91
+    reading: 91
+    sensor_type: 1
+-   connected: false
+    device_id: 099
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -96
+    sensor_type: 1
+-   connected: false
+    device_id: '100'
+    expected_error:
+    - ConnectionError
+    reading: 99
+    sensor_type: 0
+-   connected: false
+    device_id: '101'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '102'
+    expected_error:
+    - ValueError
+    reading: -57
+    sensor_type: 0
+-   connected: false
+    device_id: '103'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '104'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '105'
+    expected_error:
+    - ValueError
+    reading: 189
+    sensor_type: 0
+-   connected: false
+    device_id: '106'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '107'
+    expected: 34
+    reading: 34
+    sensor_type: 1
+-   connected: true
+    device_id: '108'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '109'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -100
+    sensor_type: 0
+-   connected: true
+    device_id: '110'
+    expected: 137
+    reading: 137
+    sensor_type: 0
+-   connected: false
+    device_id: '111'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -92
+    sensor_type: 1
+-   connected: true
+    device_id: '112'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '113'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '114'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '115'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '116'
+    expected_error:
+    - ConnectionError
+    reading: 80
+    sensor_type: 0
+-   connected: false
+    device_id: '117'
+    expected_error:
+    - ConnectionError
+    reading: 51
+    sensor_type: 0
+-   connected: false
+    device_id: '118'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '119'
+    expected: 79
+    reading: 79
+    sensor_type: 0
+-   connected: true
+    device_id: '120'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '121'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '122'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '123'
+    expected: 98
+    reading: 98
+    sensor_type: 1
+-   connected: false
+    device_id: '124'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 191
+    sensor_type: 1
+-   connected: false
+    device_id: '125'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '126'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '127'
+    expected: -33
+    reading: -33
+    sensor_type: 0
+-   connected: true
+    device_id: '128'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '129'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '130'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '131'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '132'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '133'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '134'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '135'
+    expected: 52
+    reading: 52
+    sensor_type: 0
+-   connected: true
+    device_id: '136'
+    expected: 25
+    reading: 25
+    sensor_type: 1
+-   connected: false
+    device_id: '137'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '138'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '139'
+    expected_error:
+    - ValueError
+    reading: 172
+    sensor_type: 1
+-   connected: false
+    device_id: '140'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '141'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '142'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '143'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '144'
+    expected_error:
+    - ValueError
+    reading: -56
+    sensor_type: 0
+-   connected: false
+    device_id: '145'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '146'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '147'
+    expected: 128
+    reading: 128
+    sensor_type: 0
+-   connected: true
+    device_id: '148'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '149'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '150'
+    expected_error:
+    - ConnectionError
+    reading: 89
+    sensor_type: 1
+-   connected: false
+    device_id: '151'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 154
+    sensor_type: 0
+-   connected: true
+    device_id: '152'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '153'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '154'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '155'
+    expected_error:
+    - ConnectionError
+    reading: 96
+    sensor_type: 1
+-   connected: true
+    device_id: '156'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '157'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '158'
+    expected_error:
+    - ConnectionError
+    reading: 110
+    sensor_type: 0
+-   connected: false
+    device_id: '159'
+    expected_error:
+    - ConnectionError
+    reading: 105
+    sensor_type: 0
+-   connected: false
+    device_id: '160'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '161'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '162'
+    expected_error:
+    - ConnectionError
+    reading: 90
+    sensor_type: 1
+-   connected: true
+    device_id: '163'
+    expected: 31
+    reading: 31
+    sensor_type: 0
+-   connected: false
+    device_id: '164'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '165'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '166'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '167'
+    expected: -16
+    reading: -16
+    sensor_type: 0
+-   connected: true
+    device_id: '168'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '169'
+    expected: 35
+    reading: 35
+    sensor_type: 1
+-   connected: false
+    device_id: '170'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -87
+    sensor_type: 1
+-   connected: false
+    device_id: '171'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -81
+    sensor_type: 0
+-   connected: false
+    device_id: '172'
+    expected_error:
+    - ConnectionError
+    reading: 145
+    sensor_type: 0
+-   connected: true
+    device_id: '173'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '174'
+    expected_error:
+    - ConnectionError
+    reading: 98
+    sensor_type: 0
+-   connected: false
+    device_id: '175'
+    expected_error:
+    - ConnectionError
+    reading: 106
+    sensor_type: 1
+-   connected: false
+    device_id: '176'
+    expected_error:
+    - ConnectionError
+    reading: 44
+    sensor_type: 1
+-   connected: false
+    device_id: '177'
+    expected_error:
+    - ConnectionError
+    reading: 105
+    sensor_type: 1
+-   connected: true
+    device_id: '178'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '179'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '180'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '181'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '182'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '183'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '184'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '185'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '186'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '187'
+    expected_error:
+    - ValueError
+    reading: 186
+    sensor_type: 0
+-   connected: false
+    device_id: '188'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '189'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '190'
+    expected_error:
+    - ValueError
+    reading: 171
+    sensor_type: 0
+-   connected: true
+    device_id: '191'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '192'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '193'
+    expected_error:
+    - ValueError
+    reading: 193
+    sensor_type: 0
+-   connected: true
+    device_id: '194'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '195'
+    expected: 8
+    reading: 8
+    sensor_type: 1
+-   connected: true
+    device_id: '196'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '197'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '198'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '199'
+    expected: 112
+    reading: 112
+    sensor_type: 0
+-   connected: false
+    device_id: '200'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '201'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -63
+    sensor_type: 1
+-   connected: true
+    device_id: '202'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '203'
+    expected: 150
+    reading: 150
+    sensor_type: 0
+-   connected: false
+    device_id: '204'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '205'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '206'
+    expected_error:
+    - ValueError
+    reading: -66
+    sensor_type: 1
+-   connected: false
+    device_id: '207'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -74
+    sensor_type: 0
+-   connected: true
+    device_id: '208'
+    expected_error:
+    - ValueError
+    reading: -72
+    sensor_type: 1
+-   connected: false
+    device_id: '209'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -62
+    sensor_type: 0
+-   connected: true
+    device_id: '210'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '211'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '212'
+    expected_error:
+    - ConnectionError
+    reading: 114
+    sensor_type: 0
+-   connected: false
+    device_id: '213'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 175
+    sensor_type: 0
+-   connected: false
+    device_id: '214'
+    expected_error:
+    - ConnectionError
+    reading: 122
+    sensor_type: 0
+-   connected: true
+    device_id: '215'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '216'
+    expected_error:
+    - ConnectionError
+    reading: -26
+    sensor_type: 1
+-   connected: false
+    device_id: '217'
+    expected_error:
+    - ConnectionError
+    reading: 53
+    sensor_type: 1
+-   connected: true
+    device_id: '218'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '219'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '220'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '221'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '222'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -76
+    sensor_type: 1
+-   connected: false
+    device_id: '223'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '224'
+    expected_error:
+    - ConnectionError
+    reading: 80
+    sensor_type: 1
+-   connected: true
+    device_id: '225'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '226'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '227'
+    expected_error:
+    - ValueError
+    reading: -98
+    sensor_type: 1
+-   connected: false
+    device_id: '228'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -100
+    sensor_type: 1
+-   connected: false
+    device_id: '229'
+    expected_error:
+    - ConnectionError
+    reading: -8
+    sensor_type: 0
+-   connected: true
+    device_id: '230'
+    expected: 98
+    reading: 98
+    sensor_type: 0
+-   connected: true
+    device_id: '231'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '232'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '233'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '234'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '235'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '236'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '237'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '238'
+    expected: 24
+    reading: 24
+    sensor_type: 1
+-   connected: false
+    device_id: '239'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '240'
+    expected: 43
+    reading: 43
+    sensor_type: 0
+-   connected: false
+    device_id: '241'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -94
+    sensor_type: 1
+-   connected: false
+    device_id: '242'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -61
+    sensor_type: 1
+-   connected: true
+    device_id: '243'
+    expected_error:
+    - ValueError
+    reading: -81
+    sensor_type: 0
+-   connected: true
+    device_id: '244'
+    expected: 68
+    reading: 68
+    sensor_type: 1
+-   connected: false
+    device_id: '245'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '246'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 167
+    sensor_type: 0
+-   connected: true
+    device_id: '247'
+    expected: -38
+    reading: -38
+    sensor_type: 0
+-   connected: true
+    device_id: '248'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '249'
+    expected: 94
+    reading: 94
+    sensor_type: 1
+-   connected: true
+    device_id: '250'
+    expected_error:
+    - ValueError
+    reading: 171
+    sensor_type: 0
+-   connected: false
+    device_id: '251'
+    expected_error:
+    - ConnectionError
+    reading: 76
+    sensor_type: 0
+-   connected: false
+    device_id: '252'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 159
+    sensor_type: 0
+-   connected: true
+    device_id: '253'
+    expected: -12
+    reading: -12
+    sensor_type: 0
+-   connected: true
+    device_id: '254'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '255'
+    expected: 137
+    reading: 137
+    sensor_type: 0
+-   connected: true
+    device_id: '256'
+    expected: -11
+    reading: -11
+    sensor_type: 0
+-   connected: true
+    device_id: '257'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '258'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '259'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '260'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '261'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '262'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '263'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '264'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '265'
+    expected_error:
+    - ConnectionError
+    reading: 10
+    sensor_type: 1
+-   connected: false
+    device_id: '266'
+    expected_error:
+    - ConnectionError
+    reading: 116
+    sensor_type: 0
+-   connected: true
+    device_id: '267'
+    expected: 17
+    reading: 17
+    sensor_type: 0
+-   connected: true
+    device_id: '268'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '269'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '270'
+    expected_error:
+    - ConnectionError
+    reading: 98
+    sensor_type: 1
+-   connected: true
+    device_id: '271'
+    expected: 22
+    reading: 22
+    sensor_type: 0
+-   connected: true
+    device_id: '272'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '273'
+    expected_error:
+    - ConnectionError
+    reading: 67
+    sensor_type: 1
+-   connected: true
+    device_id: '274'
+    expected: 144
+    reading: 144
+    sensor_type: 0
+-   connected: true
+    device_id: '275'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '276'
+    expected_error:
+    - ConnectionError
+    reading: 127
+    sensor_type: 0
+-   connected: false
+    device_id: '277'
+    expected_error:
+    - ConnectionError
+    reading: -29
+    sensor_type: 1
+-   connected: false
+    device_id: '278'
+    expected_error:
+    - ConnectionError
+    reading: 121
+    sensor_type: 1
+-   connected: true
+    device_id: '279'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '280'
+    expected_error:
+    - ValueError
+    reading: 164
+    sensor_type: 0
+-   connected: false
+    device_id: '281'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 152
+    sensor_type: 0
+-   connected: false
+    device_id: '282'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 180
+    sensor_type: 0
+-   connected: true
+    device_id: '283'
+    expected_error:
+    - ValueError
+    reading: -61
+    sensor_type: 0
+-   connected: true
+    device_id: '284'
+    expected_error:
+    - ValueError
+    reading: -87
+    sensor_type: 0
+-   connected: true
+    device_id: '285'
+    expected_error:
+    - ValueError
+    reading: -68
+    sensor_type: 1
+-   connected: true
+    device_id: '286'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '287'
+    expected_error:
+    - ConnectionError
+    reading: 85
+    sensor_type: 1
+-   connected: true
+    device_id: '288'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '289'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -80
+    sensor_type: 0
+-   connected: false
+    device_id: '290'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '291'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '292'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '293'
+    expected: 8
+    reading: 8
+    sensor_type: 0
+-   connected: true
+    device_id: '294'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '295'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '296'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '297'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '298'
+    expected_error:
+    - ConnectionError
+    reading: -24
+    sensor_type: 1
+-   connected: true
+    device_id: '299'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '300'
+    expected_error:
+    - ConnectionError
+    reading: 100
+    sensor_type: 0
+-   connected: true
+    device_id: '301'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '302'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '303'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '304'
+    expected_error:
+    - ValueError
+    reading: 179
+    sensor_type: 0
+-   connected: true
+    device_id: '305'
+    expected_error:
+    - ValueError
+    reading: 188
+    sensor_type: 0
+-   connected: false
+    device_id: '306'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '307'
+    expected_error:
+    - ConnectionError
+    reading: -2
+    sensor_type: 1
+-   connected: false
+    device_id: '308'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '309'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '310'
+    expected_error:
+    - ConnectionError
+    reading: 127
+    sensor_type: 0
+-   connected: false
+    device_id: '311'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '312'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -69
+    sensor_type: 1
+-   connected: false
+    device_id: '313'
+    expected_error:
+    - ConnectionError
+    reading: -5
+    sensor_type: 1
+-   connected: false
+    device_id: '314'
+    expected_error:
+    - ConnectionError
+    reading: 5
+    sensor_type: 0
+-   connected: true
+    device_id: '315'
+    expected: -38
+    reading: -38
+    sensor_type: 1
+-   connected: false
+    device_id: '316'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '317'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '318'
+    expected_error:
+    - ValueError
+    reading: 175
+    sensor_type: 0
+-   connected: false
+    device_id: '319'
+    expected_error:
+    - ConnectionError
+    reading: 137
+    sensor_type: 0
+-   connected: false
+    device_id: '320'
+    expected_error:
+    - ConnectionError
+    reading: 56
+    sensor_type: 0
+-   connected: false
+    device_id: '321'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 153
+    sensor_type: 0
+-   connected: true
+    device_id: '322'
+    expected: -21
+    reading: -21
+    sensor_type: 0
+-   connected: false
+    device_id: '323'
+    expected_error:
+    - ConnectionError
+    reading: -7
+    sensor_type: 0
+-   connected: false
+    device_id: '324'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 195
+    sensor_type: 0
+-   connected: false
+    device_id: '325'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '326'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -61
+    sensor_type: 1
+-   connected: false
+    device_id: '327'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '328'
+    expected_error:
+    - ValueError
+    reading: -55
+    sensor_type: 1
+-   connected: false
+    device_id: '329'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -63
+    sensor_type: 1
+-   connected: false
+    device_id: '330'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '331'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '332'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 173
+    sensor_type: 1
+-   connected: false
+    device_id: '333'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '334'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '335'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '336'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '337'
+    expected_error:
+    - ConnectionError
+    reading: 3
+    sensor_type: 0
+-   connected: true
+    device_id: '338'
+    expected: 92
+    reading: 92
+    sensor_type: 0
+-   connected: true
+    device_id: '339'
+    expected_error:
+    - ValueError
+    reading: -51
+    sensor_type: 1
+-   connected: false
+    device_id: '340'
+    expected_error:
+    - ConnectionError
+    reading: -42
+    sensor_type: 0
+-   connected: true
+    device_id: '341'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '342'
+    expected_error:
+    - ConnectionError
+    reading: -26
+    sensor_type: 0
+-   connected: true
+    device_id: '343'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '344'
+    expected: -33
+    reading: -33
+    sensor_type: 1
+-   connected: true
+    device_id: '345'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '346'
+    expected: -47
+    reading: -47
+    sensor_type: 1
+-   connected: false
+    device_id: '347'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '348'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '349'
+    expected_error:
+    - ConnectionError
+    reading: 129
+    sensor_type: 0
+-   connected: false
+    device_id: '350'
+    expected_error:
+    - ConnectionError
+    reading: 113
+    sensor_type: 1
+-   connected: true
+    device_id: '351'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '352'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '353'
+    expected_error:
+    - ValueError
+    reading: 165
+    sensor_type: 1
+-   connected: true
+    device_id: '354'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '355'
+    expected_error:
+    - ConnectionError
+    reading: -41
+    sensor_type: 1
+-   connected: false
+    device_id: '356'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '357'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '358'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '359'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -55
+    sensor_type: 1
+-   connected: false
+    device_id: '360'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '361'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '362'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 154
+    sensor_type: 0
+-   connected: false
+    device_id: '363'
+    expected_error:
+    - ConnectionError
+    reading: 24
+    sensor_type: 1
+-   connected: true
+    device_id: '364'
+    expected_error:
+    - ValueError
+    reading: 190
+    sensor_type: 0
+-   connected: false
+    device_id: '365'
+    expected_error:
+    - ConnectionError
+    reading: -43
+    sensor_type: 0
+-   connected: false
+    device_id: '366'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '367'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '368'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -76
+    sensor_type: 1
+-   connected: false
+    device_id: '369'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '370'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '371'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '372'
+    expected_error:
+    - ConnectionError
+    reading: -22
+    sensor_type: 1
+-   connected: false
+    device_id: '373'
+    expected_error:
+    - ConnectionError
+    reading: 102
+    sensor_type: 0
+-   connected: false
+    device_id: '374'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 176
+    sensor_type: 1
+-   connected: false
+    device_id: '375'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '376'
+    expected: 0
+    reading: 0
+    sensor_type: 1
+-   connected: true
+    device_id: '377'
+    expected: 112
+    reading: 112
+    sensor_type: 0
+-   connected: false
+    device_id: '378'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '379'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -93
+    sensor_type: 1
+-   connected: true
+    device_id: '380'
+    expected: 30
+    reading: 30
+    sensor_type: 1
+-   connected: false
+    device_id: '381'
+    expected_error:
+    - ConnectionError
+    reading: 60
+    sensor_type: 1
+-   connected: false
+    device_id: '382'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '383'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '384'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '385'
+    expected_error:
+    - ConnectionError
+    reading: 140
+    sensor_type: 1
+-   connected: true
+    device_id: '386'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '387'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '388'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '389'
+    expected_error:
+    - ConnectionError
+    reading: 7
+    sensor_type: 0
+-   connected: true
+    device_id: '390'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '391'
+    expected_error:
+    - ConnectionError
+    reading: -28
+    sensor_type: 1
+-   connected: false
+    device_id: '392'
+    expected_error:
+    - ConnectionError
+    reading: 125
+    sensor_type: 0
+-   connected: true
+    device_id: '393'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '394'
+    expected_error:
+    - ValueError
+    reading: -79
+    sensor_type: 1
+-   connected: true
+    device_id: '395'
+    expected_error:
+    - ValueError
+    reading: 153
+    sensor_type: 1
+-   connected: true
+    device_id: '396'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '397'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '398'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '399'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '400'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '401'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '402'
+    expected: 144
+    reading: 144
+    sensor_type: 1
+-   connected: true
+    device_id: '403'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '404'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '405'
+    expected_error:
+    - ValueError
+    reading: -68
+    sensor_type: 1
+-   connected: false
+    device_id: '406'
+    expected_error:
+    - ConnectionError
+    reading: 21
+    sensor_type: 1
+-   connected: true
+    device_id: '407'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '408'
+    expected_error:
+    - ConnectionError
+    reading: 65
+    sensor_type: 0
+-   connected: true
+    device_id: '409'
+    expected: -39
+    reading: -39
+    sensor_type: 1
+-   connected: false
+    device_id: '410'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '411'
+    expected_error:
+    - ConnectionError
+    reading: 119
+    sensor_type: 0
+-   connected: true
+    device_id: '412'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '413'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '414'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 176
+    sensor_type: 0
+-   connected: false
+    device_id: '415'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '416'
+    expected: 78
+    reading: 78
+    sensor_type: 0
+-   connected: true
+    device_id: '417'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '418'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '419'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '420'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -64
+    sensor_type: 0
+-   connected: false
+    device_id: '421'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '422'
+    expected_error:
+    - ValueError
+    reading: -62
+    sensor_type: 0
+-   connected: true
+    device_id: '423'
+    expected_error:
+    - ValueError
+    reading: -64
+    sensor_type: 0
+-   connected: false
+    device_id: '424'
+    expected_error:
+    - ConnectionError
+    reading: 66
+    sensor_type: 0
+-   connected: true
+    device_id: '425'
+    expected_error:
+    - ValueError
+    reading: 197
+    sensor_type: 0
+-   connected: false
+    device_id: '426'
+    expected_error:
+    - ConnectionError
+    reading: 1
+    sensor_type: 0
+-   connected: false
+    device_id: '427'
+    expected_error:
+    - ConnectionError
+    reading: 84
+    sensor_type: 1
+-   connected: false
+    device_id: '428'
+    expected_error:
+    - ConnectionError
+    reading: 93
+    sensor_type: 0
+-   connected: false
+    device_id: '429'
+    expected_error:
+    - ConnectionError
+    reading: 150
+    sensor_type: 1
+-   connected: false
+    device_id: '430'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '431'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 184
+    sensor_type: 0
+-   connected: true
+    device_id: '432'
+    expected: 107
+    reading: 107
+    sensor_type: 1
+-   connected: false
+    device_id: '433'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '434'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '435'
+    expected_error:
+    - ConnectionError
+    reading: 120
+    sensor_type: 0
+-   connected: false
+    device_id: '436'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '437'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '438'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 178
+    sensor_type: 0
+-   connected: true
+    device_id: '439'
+    expected: 5
+    reading: 5
+    sensor_type: 1
+-   connected: false
+    device_id: '440'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '441'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '442'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '443'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '444'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -54
+    sensor_type: 1
+-   connected: false
+    device_id: '445'
+    expected_error:
+    - ConnectionError
+    reading: -8
+    sensor_type: 1
+-   connected: false
+    device_id: '446'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '447'
+    expected: 45
+    reading: 45
+    sensor_type: 1
+-   connected: false
+    device_id: '448'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '449'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '450'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '451'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '452'
+    expected: 46
+    reading: 46
+    sensor_type: 0
+-   connected: true
+    device_id: '453'
+    expected: 107
+    reading: 107
+    sensor_type: 0
+-   connected: true
+    device_id: '454'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '455'
+    expected_error:
+    - ConnectionError
+    reading: 90
+    sensor_type: 0
+-   connected: false
+    device_id: '456'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '457'
+    expected_error:
+    - ValueError
+    reading: -71
+    sensor_type: 0
+-   connected: true
+    device_id: '458'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '459'
+    expected: 58
+    reading: 58
+    sensor_type: 0
+-   connected: false
+    device_id: '460'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '461'
+    expected_error:
+    - ConnectionError
+    reading: 110
+    sensor_type: 0
+-   connected: false
+    device_id: '462'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -60
+    sensor_type: 1
+-   connected: true
+    device_id: '463'
+    expected: 32
+    reading: 32
+    sensor_type: 1
+-   connected: false
+    device_id: '464'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -52
+    sensor_type: 1
+-   connected: true
+    device_id: '465'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '466'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '467'
+    expected_error:
+    - ConnectionError
+    reading: 94
+    sensor_type: 1
+-   connected: false
+    device_id: '468'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 155
+    sensor_type: 0
+-   connected: true
+    device_id: '469'
+    expected: 52
+    reading: 52
+    sensor_type: 1
+-   connected: false
+    device_id: '470'
+    expected_error:
+    - ConnectionError
+    reading: 122
+    sensor_type: 0
+-   connected: true
+    device_id: '471'
+    expected: 11
+    reading: 11
+    sensor_type: 0
+-   connected: false
+    device_id: '472'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '473'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 172
+    sensor_type: 0
+-   connected: true
+    device_id: '474'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '475'
+    expected_error:
+    - ValueError
+    reading: 188
+    sensor_type: 1
+-   connected: true
+    device_id: '476'
+    expected: 150
+    reading: 150
+    sensor_type: 1
+-   connected: true
+    device_id: '477'
+    expected_error:
+    - ValueError
+    reading: 166
+    sensor_type: 1
+-   connected: true
+    device_id: '478'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '479'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 152
+    sensor_type: 0
+-   connected: false
+    device_id: '480'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '481'
+    expected: 63
+    reading: 63
+    sensor_type: 0
+-   connected: true
+    device_id: '482'
+    expected: -16
+    reading: -16
+    sensor_type: 0
+-   connected: false
+    device_id: '483'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '484'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '485'
+    expected_error:
+    - ConnectionError
+    reading: 119
+    sensor_type: 0
+-   connected: true
+    device_id: '486'
+    expected: -37
+    reading: -37
+    sensor_type: 1
+-   connected: false
+    device_id: '487'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '488'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -81
+    sensor_type: 1
+-   connected: true
+    device_id: '489'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '490'
+    expected_error:
+    - ValueError
+    reading: 188
+    sensor_type: 1
+-   connected: true
+    device_id: '491'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '492'
+    expected: 18
+    reading: 18
+    sensor_type: 0
+-   connected: true
+    device_id: '493'
+    expected: -11
+    reading: -11
+    sensor_type: 1
+-   connected: false
+    device_id: '494'
+    expected_error:
+    - ConnectionError
+    reading: 39
+    sensor_type: 0
+-   connected: false
+    device_id: '495'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 175
+    sensor_type: 1
+-   connected: true
+    device_id: '496'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '497'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '498'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '499'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 168
+    sensor_type: 1
+-   connected: false
+    device_id: '500'
+    expected_error:
+    - ConnectionError
+    reading: 149
+    sensor_type: 0
+-   connected: true
+    device_id: '501'
+    expected: 35
+    reading: 35
+    sensor_type: 0
+-   connected: false
+    device_id: '502'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -80
+    sensor_type: 1
+-   connected: false
+    device_id: '503'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '504'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '505'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '506'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '507'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '508'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -93
+    sensor_type: 1
+-   connected: false
+    device_id: '509'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '510'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '511'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '512'
+    expected_error:
+    - ConnectionError
+    reading: 41
+    sensor_type: 0
+-   connected: false
+    device_id: '513'
+    expected_error:
+    - ConnectionError
+    reading: 141
+    sensor_type: 1
+-   connected: true
+    device_id: '514'
+    expected: 90
+    reading: 90
+    sensor_type: 1
+-   connected: true
+    device_id: '515'
+    expected_error:
+    - ValueError
+    reading: -95
+    sensor_type: 0
+-   connected: false
+    device_id: '516'
+    expected_error:
+    - ConnectionError
+    reading: 62
+    sensor_type: 0
+-   connected: true
+    device_id: '517'
+    expected: 146
+    reading: 146
+    sensor_type: 0
+-   connected: false
+    device_id: '518'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '519'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -95
+    sensor_type: 1
+-   connected: true
+    device_id: '520'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '521'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -85
+    sensor_type: 0
+-   connected: true
+    device_id: '522'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '523'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '524'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -69
+    sensor_type: 0
+-   connected: false
+    device_id: '525'
+    expected_error:
+    - ConnectionError
+    reading: 15
+    sensor_type: 0
+-   connected: false
+    device_id: '526'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '527'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 153
+    sensor_type: 0
+-   connected: false
+    device_id: '528'
+    expected_error:
+    - ConnectionError
+    reading: 99
+    sensor_type: 0
+-   connected: false
+    device_id: '529'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '530'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '531'
+    expected: 149
+    reading: 149
+    sensor_type: 1
+-   connected: true
+    device_id: '532'
+    expected: -14
+    reading: -14
+    sensor_type: 1
+-   connected: false
+    device_id: '533'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '534'
+    expected: 75
+    reading: 75
+    sensor_type: 0
+-   connected: true
+    device_id: '535'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '536'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '537'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 192
+    sensor_type: 0
+-   connected: false
+    device_id: '538'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '539'
+    expected_error:
+    - ConnectionError
+    reading: 33
+    sensor_type: 0
+-   connected: false
+    device_id: '540'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '541'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '542'
+    expected: 124
+    reading: 124
+    sensor_type: 0
+-   connected: false
+    device_id: '543'
+    expected_error:
+    - ConnectionError
+    reading: -16
+    sensor_type: 0
+-   connected: true
+    device_id: '544'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '545'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 160
+    sensor_type: 1
+-   connected: true
+    device_id: '546'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '547'
+    expected_error:
+    - ConnectionError
+    reading: 15
+    sensor_type: 1
+-   connected: true
+    device_id: '548'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '549'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '550'
+    expected_error:
+    - ConnectionError
+    reading: 92
+    sensor_type: 0
+-   connected: false
+    device_id: '551'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '552'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '553'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '554'
+    expected_error:
+    - ConnectionError
+    reading: 115
+    sensor_type: 0
+-   connected: false
+    device_id: '555'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -61
+    sensor_type: 1
+-   connected: false
+    device_id: '556'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '557'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '558'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 177
+    sensor_type: 1
+-   connected: true
+    device_id: '559'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '560'
+    expected: 127
+    reading: 127
+    sensor_type: 1
+-   connected: true
+    device_id: '561'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '562'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '563'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '564'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '565'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '566'
+    expected: -16
+    reading: -16
+    sensor_type: 1
+-   connected: false
+    device_id: '567'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 187
+    sensor_type: 0
+-   connected: false
+    device_id: '568'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '569'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '570'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 188
+    sensor_type: 1
+-   connected: true
+    device_id: '571'
+    expected: -25
+    reading: -25
+    sensor_type: 1
+-   connected: true
+    device_id: '572'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '573'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '574'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '575'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '576'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '577'
+    expected_error:
+    - ConnectionError
+    reading: 143
+    sensor_type: 1
+-   connected: true
+    device_id: '578'
+    expected: 88
+    reading: 88
+    sensor_type: 1
+-   connected: true
+    device_id: '579'
+    expected: 64
+    reading: 64
+    sensor_type: 0
+-   connected: true
+    device_id: '580'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '581'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '582'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '583'
+    expected_error:
+    - ConnectionError
+    reading: 101
+    sensor_type: 1
+-   connected: true
+    device_id: '584'
+    expected: 65
+    reading: 65
+    sensor_type: 0
+-   connected: true
+    device_id: '585'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '586'
+    expected_error:
+    - ConnectionError
+    reading: -3
+    sensor_type: 0
+-   connected: false
+    device_id: '587'
+    expected_error:
+    - ConnectionError
+    reading: -46
+    sensor_type: 0
+-   connected: true
+    device_id: '588'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '589'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '590'
+    expected_error:
+    - ValueError
+    reading: 195
+    sensor_type: 0
+-   connected: false
+    device_id: '591'
+    expected_error:
+    - ConnectionError
+    reading: 83
+    sensor_type: 1
+-   connected: true
+    device_id: '592'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '593'
+    expected: 43
+    reading: 43
+    sensor_type: 0
+-   connected: true
+    device_id: '594'
+    expected: 26
+    reading: 26
+    sensor_type: 1
+-   connected: true
+    device_id: '595'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '596'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '597'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -86
+    sensor_type: 0
+-   connected: false
+    device_id: '598'
+    expected_error:
+    - ConnectionError
+    reading: -40
+    sensor_type: 1
+-   connected: true
+    device_id: '599'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '600'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 190
+    sensor_type: 1
+-   connected: true
+    device_id: '601'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '602'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '603'
+    expected: 133
+    reading: 133
+    sensor_type: 1
+-   connected: false
+    device_id: '604'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -98
+    sensor_type: 0
+-   connected: true
+    device_id: '605'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '606'
+    expected: -7
+    reading: -7
+    sensor_type: 1
+-   connected: true
+    device_id: '607'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '608'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '609'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 165
+    sensor_type: 0
+-   connected: true
+    device_id: '610'
+    expected_error:
+    - ValueError
+    reading: 180
+    sensor_type: 1
+-   connected: true
+    device_id: '611'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '612'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 159
+    sensor_type: 0
+-   connected: false
+    device_id: '613'
+    expected_error:
+    - ConnectionError
+    reading: -18
+    sensor_type: 0
+-   connected: false
+    device_id: '614'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '615'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '616'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '617'
+    expected_error:
+    - ConnectionError
+    reading: -12
+    sensor_type: 0
+-   connected: true
+    device_id: '618'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '619'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '620'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '621'
+    expected: -47
+    reading: -47
+    sensor_type: 1
+-   connected: false
+    device_id: '622'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 191
+    sensor_type: 0
+-   connected: true
+    device_id: '623'
+    expected: 53
+    reading: 53
+    sensor_type: 1
+-   connected: false
+    device_id: '624'
+    expected_error:
+    - ConnectionError
+    reading: 120
+    sensor_type: 0
+-   connected: true
+    device_id: '625'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '626'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '627'
+    expected_error:
+    - ValueError
+    reading: 172
+    sensor_type: 0
+-   connected: true
+    device_id: '628'
+    expected: 112
+    reading: 112
+    sensor_type: 0
+-   connected: false
+    device_id: '629'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '630'
+    expected_error:
+    - ValueError
+    reading: -76
+    sensor_type: 1
+-   connected: false
+    device_id: '631'
+    expected_error:
+    - ConnectionError
+    reading: -34
+    sensor_type: 0
+-   connected: false
+    device_id: '632'
+    expected_error:
+    - ConnectionError
+    reading: -49
+    sensor_type: 1
+-   connected: true
+    device_id: '633'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '634'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '635'
+    expected: 22
+    reading: 22
+    sensor_type: 0
+-   connected: true
+    device_id: '636'
+    expected: 116
+    reading: 116
+    sensor_type: 1
+-   connected: false
+    device_id: '637'
+    expected_error:
+    - ConnectionError
+    reading: 16
+    sensor_type: 0
+-   connected: false
+    device_id: '638'
+    expected_error:
+    - ConnectionError
+    reading: -20
+    sensor_type: 1
+-   connected: true
+    device_id: '639'
+    expected: 149
+    reading: 149
+    sensor_type: 1
+-   connected: false
+    device_id: '640'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '641'
+    expected: 95
+    reading: 95
+    sensor_type: 1
+-   connected: true
+    device_id: '642'
+    expected_error:
+    - ValueError
+    reading: 172
+    sensor_type: 1
+-   connected: false
+    device_id: '643'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 178
+    sensor_type: 0
+-   connected: false
+    device_id: '644'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '645'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '646'
+    expected_error:
+    - ValueError
+    reading: -79
+    sensor_type: 1
+-   connected: false
+    device_id: '647'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '648'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '649'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '650'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '651'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '652'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '653'
+    expected_error:
+    - ValueError
+    reading: -89
+    sensor_type: 0
+-   connected: true
+    device_id: '654'
+    expected: 90
+    reading: 90
+    sensor_type: 0
+-   connected: true
+    device_id: '655'
+    expected_error:
+    - ValueError
+    reading: -67
+    sensor_type: 1
+-   connected: false
+    device_id: '656'
+    expected_error:
+    - ConnectionError
+    reading: -47
+    sensor_type: 1
+-   connected: false
+    device_id: '657'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 196
+    sensor_type: 1
+-   connected: true
+    device_id: '658'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '659'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 175
+    sensor_type: 0
+-   connected: true
+    device_id: '660'
+    expected_error:
+    - ValueError
+    reading: 188
+    sensor_type: 1
+-   connected: false
+    device_id: '661'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '662'
+    expected: 45
+    reading: 45
+    sensor_type: 0
+-   connected: false
+    device_id: '663'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 184
+    sensor_type: 0
+-   connected: false
+    device_id: '664'
+    expected_error:
+    - ConnectionError
+    reading: -15
+    sensor_type: 0
+-   connected: true
+    device_id: '665'
+    expected_error:
+    - ValueError
+    reading: -93
+    sensor_type: 1
+-   connected: false
+    device_id: '666'
+    expected_error:
+    - ConnectionError
+    reading: -44
+    sensor_type: 0
+-   connected: false
+    device_id: '667'
+    expected_error:
+    - ConnectionError
+    reading: 29
+    sensor_type: 1
+-   connected: false
+    device_id: '668'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '669'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '670'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '671'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '672'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '673'
+    expected_error:
+    - ConnectionError
+    reading: 140
+    sensor_type: 1
+-   connected: true
+    device_id: '674'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '675'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '676'
+    expected: -27
+    reading: -27
+    sensor_type: 0
+-   connected: false
+    device_id: '677'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '678'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '679'
+    expected_error:
+    - ValueError
+    reading: 200
+    sensor_type: 0
+-   connected: true
+    device_id: '680'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '681'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '682'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '683'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '684'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '685'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '686'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -78
+    sensor_type: 1
+-   connected: true
+    device_id: '687'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '688'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '689'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '690'
+    expected_error:
+    - ConnectionError
+    reading: -21
+    sensor_type: 0
+-   connected: false
+    device_id: '691'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -80
+    sensor_type: 1
+-   connected: false
+    device_id: '692'
+    expected_error:
+    - ConnectionError
+    reading: 111
+    sensor_type: 1
+-   connected: false
+    device_id: '693'
+    expected_error:
+    - ConnectionError
+    reading: 54
+    sensor_type: 0
+-   connected: true
+    device_id: '694'
+    expected_error:
+    - ValueError
+    reading: -95
+    sensor_type: 1
+-   connected: true
+    device_id: '695'
+    expected: 118
+    reading: 118
+    sensor_type: 0
+-   connected: false
+    device_id: '696'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '697'
+    expected_error:
+    - ConnectionError
+    reading: 129
+    sensor_type: 1
+-   connected: false
+    device_id: '698'
+    expected_error:
+    - ConnectionError
+    reading: 8
+    sensor_type: 0
+-   connected: true
+    device_id: '699'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '700'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '701'
+    expected: 78
+    reading: 78
+    sensor_type: 0
+-   connected: false
+    device_id: '702'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '703'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '704'
+    expected: -3
+    reading: -3
+    sensor_type: 0
+-   connected: false
+    device_id: '705'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -53
+    sensor_type: 0
+-   connected: true
+    device_id: '706'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '707'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '708'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '709'
+    expected_error:
+    - ConnectionError
+    reading: 104
+    sensor_type: 1
+-   connected: true
+    device_id: '710'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '711'
+    expected_error:
+    - ConnectionError
+    reading: 130
+    sensor_type: 0
+-   connected: false
+    device_id: '712'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 196
+    sensor_type: 1
+-   connected: true
+    device_id: '713'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '714'
+    expected: -3
+    reading: -3
+    sensor_type: 0
+-   connected: false
+    device_id: '715'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '716'
+    expected_error:
+    - ConnectionError
+    reading: -45
+    sensor_type: 0
+-   connected: false
+    device_id: '717'
+    expected_error:
+    - ConnectionError
+    reading: -50
+    sensor_type: 0
+-   connected: true
+    device_id: '718'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '719'
+    expected_error:
+    - ConnectionError
+    reading: 34
+    sensor_type: 0
+-   connected: false
+    device_id: '720'
+    expected_error:
+    - ConnectionError
+    reading: 75
+    sensor_type: 0
+-   connected: false
+    device_id: '721'
+    expected_error:
+    - ConnectionError
+    reading: -34
+    sensor_type: 1
+-   connected: true
+    device_id: '722'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '723'
+    expected_error:
+    - ConnectionError
+    reading: -32
+    sensor_type: 0
+-   connected: true
+    device_id: '724'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '725'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '726'
+    expected_error:
+    - ValueError
+    reading: -90
+    sensor_type: 0
+-   connected: false
+    device_id: '727'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -59
+    sensor_type: 1
+-   connected: true
+    device_id: '728'
+    expected: 40
+    reading: 40
+    sensor_type: 0
+-   connected: true
+    device_id: '729'
+    expected: 13
+    reading: 13
+    sensor_type: 0
+-   connected: true
+    device_id: '730'
+    expected_error:
+    - ValueError
+    reading: 162
+    sensor_type: 1
+-   connected: true
+    device_id: '731'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '732'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 155
+    sensor_type: 0
+-   connected: true
+    device_id: '733'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '734'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '735'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '736'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '737'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '738'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '739'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '740'
+    expected_error:
+    - ValueError
+    reading: 186
+    sensor_type: 0
+-   connected: false
+    device_id: '741'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '742'
+    expected_error:
+    - ConnectionError
+    reading: 34
+    sensor_type: 1
+-   connected: true
+    device_id: '743'
+    expected: 132
+    reading: 132
+    sensor_type: 1
+-   connected: false
+    device_id: '744'
+    expected_error:
+    - ConnectionError
+    reading: 123
+    sensor_type: 1
+-   connected: true
+    device_id: '745'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '746'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '747'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '748'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '749'
+    expected: -11
+    reading: -11
+    sensor_type: 1
+-   connected: false
+    device_id: '750'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 162
+    sensor_type: 0
+-   connected: false
+    device_id: '751'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -53
+    sensor_type: 0
+-   connected: false
+    device_id: '752'
+    expected_error:
+    - ConnectionError
+    reading: 93
+    sensor_type: 1
+-   connected: true
+    device_id: '753'
+    expected: 17
+    reading: 17
+    sensor_type: 0
+-   connected: true
+    device_id: '754'
+    expected: 63
+    reading: 63
+    sensor_type: 0
+-   connected: true
+    device_id: '755'
+    expected: -39
+    reading: -39
+    sensor_type: 0
+-   connected: false
+    device_id: '756'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -77
+    sensor_type: 1
+-   connected: true
+    device_id: '757'
+    expected_error:
+    - ValueError
+    reading: 155
+    sensor_type: 1
+-   connected: false
+    device_id: '758'
+    expected_error:
+    - ConnectionError
+    reading: 110
+    sensor_type: 1
+-   connected: true
+    device_id: '759'
+    expected: 128
+    reading: 128
+    sensor_type: 0
+-   connected: false
+    device_id: '760'
+    expected_error:
+    - ConnectionError
+    reading: 126
+    sensor_type: 0
+-   connected: false
+    device_id: '761'
+    expected_error:
+    - ConnectionError
+    reading: 21
+    sensor_type: 0
+-   connected: false
+    device_id: '762'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '763'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '764'
+    expected_error:
+    - ValueError
+    reading: 175
+    sensor_type: 0
+-   connected: true
+    device_id: '765'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '766'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -51
+    sensor_type: 1
+-   connected: false
+    device_id: '767'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '768'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '769'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '770'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '771'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '772'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '773'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '774'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '775'
+    expected_error:
+    - ConnectionError
+    reading: 33
+    sensor_type: 0
+-   connected: false
+    device_id: '776'
+    expected_error:
+    - ConnectionError
+    reading: 95
+    sensor_type: 1
+-   connected: false
+    device_id: '777'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '778'
+    expected_error:
+    - ConnectionError
+    reading: 104
+    sensor_type: 1
+-   connected: false
+    device_id: '779'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 157
+    sensor_type: 1
+-   connected: false
+    device_id: '780'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '781'
+    expected: -38
+    reading: -38
+    sensor_type: 1
+-   connected: false
+    device_id: '782'
+    expected_error:
+    - ConnectionError
+    reading: 62
+    sensor_type: 0
+-   connected: true
+    device_id: '783'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '784'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '785'
+    expected: -49
+    reading: -49
+    sensor_type: 1
+-   connected: false
+    device_id: '786'
+    expected_error:
+    - ConnectionError
+    reading: 117
+    sensor_type: 0
+-   connected: false
+    device_id: '787'
+    expected_error:
+    - ConnectionError
+    reading: -34
+    sensor_type: 0
+-   connected: true
+    device_id: '788'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '789'
+    expected: -45
+    reading: -45
+    sensor_type: 0
+-   connected: false
+    device_id: '790'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -71
+    sensor_type: 0
+-   connected: false
+    device_id: '791'
+    expected_error:
+    - ConnectionError
+    reading: 77
+    sensor_type: 1
+-   connected: true
+    device_id: '792'
+    expected: 132
+    reading: 132
+    sensor_type: 1
+-   connected: true
+    device_id: '793'
+    expected: -22
+    reading: -22
+    sensor_type: 1
+-   connected: true
+    device_id: '794'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '795'
+    expected_error:
+    - ConnectionError
+    reading: 41
+    sensor_type: 1
+-   connected: true
+    device_id: '796'
+    expected_error:
+    - ValueError
+    reading: 162
+    sensor_type: 0
+-   connected: true
+    device_id: '797'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '798'
+    expected: 26
+    reading: 26
+    sensor_type: 1
+-   connected: true
+    device_id: '799'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '800'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '801'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '802'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '803'
+    expected_error:
+    - ValueError
+    reading: -98
+    sensor_type: 0
+-   connected: false
+    device_id: '804'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '805'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '806'
+    expected_error:
+    - ValueError
+    reading: -61
+    sensor_type: 1
+-   connected: true
+    device_id: '807'
+    expected_error:
+    - ValueError
+    reading: -80
+    sensor_type: 0
+-   connected: true
+    device_id: '808'
+    expected_error:
+    - ValueError
+    reading: 184
+    sensor_type: 1
+-   connected: true
+    device_id: '809'
+    expected: -27
+    reading: -27
+    sensor_type: 1
+-   connected: false
+    device_id: '810'
+    expected_error:
+    - ConnectionError
+    reading: -31
+    sensor_type: 1
+-   connected: false
+    device_id: '811'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '812'
+    expected_error:
+    - ValueError
+    reading: 159
+    sensor_type: 1
+-   connected: true
+    device_id: '813'
+    expected: -5
+    reading: -5
+    sensor_type: 0
+-   connected: true
+    device_id: '814'
+    expected: 61
+    reading: 61
+    sensor_type: 1
+-   connected: true
+    device_id: '815'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '816'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '817'
+    expected_error:
+    - ConnectionError
+    reading: 45
+    sensor_type: 0
+-   connected: true
+    device_id: '818'
+    expected: 135
+    reading: 135
+    sensor_type: 0
+-   connected: false
+    device_id: '819'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -89
+    sensor_type: 1
+-   connected: false
+    device_id: '820'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '821'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '822'
+    expected_error:
+    - ValueError
+    reading: -62
+    sensor_type: 1
+-   connected: false
+    device_id: '823'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '824'
+    expected: -6
+    reading: -6
+    sensor_type: 0
+-   connected: true
+    device_id: '825'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '826'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '827'
+    expected_error:
+    - ValueError
+    reading: 173
+    sensor_type: 0
+-   connected: true
+    device_id: '828'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '829'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '830'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '831'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '832'
+    expected_error:
+    - ConnectionError
+    reading: 87
+    sensor_type: 0
+-   connected: false
+    device_id: '833'
+    expected_error:
+    - ConnectionError
+    reading: 101
+    sensor_type: 0
+-   connected: true
+    device_id: '834'
+    expected_error:
+    - ValueError
+    reading: -87
+    sensor_type: 0
+-   connected: true
+    device_id: '835'
+    expected: -10
+    reading: -10
+    sensor_type: 0
+-   connected: false
+    device_id: '836'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '837'
+    expected_error:
+    - ConnectionError
+    reading: 71
+    sensor_type: 1
+-   connected: false
+    device_id: '838'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '839'
+    expected_error:
+    - ConnectionError
+    reading: 77
+    sensor_type: 1
+-   connected: false
+    device_id: '840'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -70
+    sensor_type: 0
+-   connected: true
+    device_id: '841'
+    expected: 27
+    reading: 27
+    sensor_type: 0
+-   connected: false
+    device_id: '842'
+    expected_error:
+    - ConnectionError
+    reading: 79
+    sensor_type: 1
+-   connected: true
+    device_id: '843'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '844'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '845'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '846'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 192
+    sensor_type: 1
+-   connected: false
+    device_id: '847'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '848'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '849'
+    expected_error:
+    - ValueError
+    reading: 200
+    sensor_type: 0
+-   connected: false
+    device_id: '850'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '851'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '852'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 175
+    sensor_type: 0
+-   connected: true
+    device_id: '853'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '854'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '855'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '856'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '857'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '858'
+    expected: -40
+    reading: -40
+    sensor_type: 0
+-   connected: false
+    device_id: '859'
+    expected_error:
+    - ConnectionError
+    reading: 4
+    sensor_type: 0
+-   connected: false
+    device_id: '860'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '861'
+    expected_error:
+    - ConnectionError
+    reading: 77
+    sensor_type: 0
+-   connected: false
+    device_id: '862'
+    expected_error:
+    - ConnectionError
+    reading: 135
+    sensor_type: 1
+-   connected: false
+    device_id: '863'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -99
+    sensor_type: 0
+-   connected: false
+    device_id: '864'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '865'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '866'
+    expected_error:
+    - ConnectionError
+    reading: 47
+    sensor_type: 0
+-   connected: false
+    device_id: '867'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '868'
+    expected_error:
+    - ValueError
+    reading: -99
+    sensor_type: 1
+-   connected: true
+    device_id: '869'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '870'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '871'
+    expected_error:
+    - ValueError
+    reading: -96
+    sensor_type: 1
+-   connected: true
+    device_id: '872'
+    expected_error:
+    - ValueError
+    reading: 170
+    sensor_type: 1
+-   connected: true
+    device_id: '873'
+    expected: -22
+    reading: -22
+    sensor_type: 0
+-   connected: false
+    device_id: '874'
+    expected_error:
+    - ConnectionError
+    reading: 28
+    sensor_type: 0
+-   connected: false
+    device_id: '875'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 175
+    sensor_type: 0
+-   connected: false
+    device_id: '876'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '877'
+    expected: 83
+    reading: 83
+    sensor_type: 1
+-   connected: false
+    device_id: '878'
+    expected_error:
+    - ConnectionError
+    reading: 123
+    sensor_type: 0
+-   connected: false
+    device_id: '879'
+    expected_error:
+    - ConnectionError
+    reading: -45
+    sensor_type: 1
+-   connected: true
+    device_id: '880'
+    expected: 104
+    reading: 104
+    sensor_type: 0
+-   connected: false
+    device_id: '881'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '882'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '883'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '884'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '885'
+    expected: 139
+    reading: 139
+    sensor_type: 0
+-   connected: false
+    device_id: '886'
+    expected_error:
+    - ConnectionError
+    reading: 20
+    sensor_type: 1
+-   connected: true
+    device_id: '887'
+    expected: -2
+    reading: -2
+    sensor_type: 0
+-   connected: false
+    device_id: '888'
+    expected_error:
+    - ConnectionError
+    reading: 56
+    sensor_type: 0
+-   connected: false
+    device_id: '889'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '890'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '891'
+    expected: 121
+    reading: 121
+    sensor_type: 0
+-   connected: true
+    device_id: '892'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '893'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '894'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '895'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '896'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '897'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '898'
+    expected_error:
+    - ConnectionError
+    reading: 97
+    sensor_type: 0
+-   connected: true
+    device_id: '899'
+    expected: -22
+    reading: -22
+    sensor_type: 1
+-   connected: false
+    device_id: '900'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '901'
+    expected: 146
+    reading: 146
+    sensor_type: 1
+-   connected: true
+    device_id: '902'
+    expected: 57
+    reading: 57
+    sensor_type: 1
+-   connected: false
+    device_id: '903'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '904'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '905'
+    expected: -9
+    reading: -9
+    sensor_type: 0
+-   connected: true
+    device_id: '906'
+    expected: -14
+    reading: -14
+    sensor_type: 0
+-   connected: true
+    device_id: '907'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '908'
+    expected_error:
+    - ValueError
+    reading: 168
+    sensor_type: 1
+-   connected: false
+    device_id: '909'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 185
+    sensor_type: 0
+-   connected: false
+    device_id: '910'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -87
+    sensor_type: 1
+-   connected: true
+    device_id: '911'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '912'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -82
+    sensor_type: 1
+-   connected: false
+    device_id: '913'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '914'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '915'
+    expected_error:
+    - ValueError
+    reading: 180
+    sensor_type: 1
+-   connected: false
+    device_id: '916'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '917'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '918'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '919'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '920'
+    expected: -39
+    reading: -39
+    sensor_type: 1
+-   connected: true
+    device_id: '921'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '922'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '923'
+    expected_error:
+    - ValueError
+    reading: 183
+    sensor_type: 0
+-   connected: true
+    device_id: '924'
+    expected: 48
+    reading: 48
+    sensor_type: 1
+-   connected: false
+    device_id: '925'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '926'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '927'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '928'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '929'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '930'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '931'
+    expected_error:
+    - ConnectionError
+    reading: -7
+    sensor_type: 1
+-   connected: true
+    device_id: '932'
+    expected: 77
+    reading: 77
+    sensor_type: 1
+-   connected: false
+    device_id: '933'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '934'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '935'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -100
+    sensor_type: 0
+-   connected: false
+    device_id: '936'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '937'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '938'
+    expected: 59
+    reading: 59
+    sensor_type: 1
+-   connected: true
+    device_id: '939'
+    expected: 149
+    reading: 149
+    sensor_type: 1
+-   connected: true
+    device_id: '940'
+    expected: 94
+    reading: 94
+    sensor_type: 1
+-   connected: true
+    device_id: '941'
+    expected_error:
+    - ValueError
+    reading: 186
+    sensor_type: 0
+-   connected: true
+    device_id: '942'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '943'
+    expected_error:
+    - ConnectionError
+    reading: -19
+    sensor_type: 1
+-   connected: true
+    device_id: '944'
+    expected: 122
+    reading: 122
+    sensor_type: 1
+-   connected: true
+    device_id: '945'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '946'
+    expected: 92
+    reading: 92
+    sensor_type: 0
+-   connected: false
+    device_id: '947'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 196
+    sensor_type: 1
+-   connected: true
+    device_id: '948'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '949'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '950'
+    expected: -18
+    reading: -18
+    sensor_type: 0
+-   connected: true
+    device_id: '951'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '952'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '953'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '954'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '955'
+    expected: -1
+    reading: -1
+    sensor_type: 1
+-   connected: false
+    device_id: '956'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '957'
+    expected: 60
+    reading: 60
+    sensor_type: 0
+-   connected: false
+    device_id: '958'
+    expected_error:
+    - ConnectionError
+    reading: -35
+    sensor_type: 0
+-   connected: true
+    device_id: '959'
+    expected: 100
+    reading: 100
+    sensor_type: 1
+-   connected: true
+    device_id: '960'
+    expected_error:
+    - ValueError
+    reading: 173
+    sensor_type: 1
+-   connected: true
+    device_id: '961'
+    expected: -9
+    reading: -9
+    sensor_type: 0
+-   connected: false
+    device_id: '962'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '963'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '964'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 155
+    sensor_type: 0
+-   connected: false
+    device_id: '965'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '966'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -57
+    sensor_type: 1
+-   connected: false
+    device_id: '967'
+    expected_error:
+    - ConnectionError
+    reading: 74
+    sensor_type: 0
+-   connected: true
+    device_id: '968'
+    expected_error:
+    - ValueError
+    reading: 199
+    sensor_type: 0
+-   connected: true
+    device_id: '969'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '970'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '971'
+    expected_error:
+    - ConnectionError
+    reading: 22
+    sensor_type: 0
+-   connected: false
+    device_id: '972'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '973'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '974'
+    expected_error:
+    - ValueError
+    reading: -64
+    sensor_type: 0
+-   connected: false
+    device_id: '975'
+    expected_error:
+    - ConnectionError
+    reading: 54
+    sensor_type: 1
+-   connected: true
+    device_id: '976'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '977'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '978'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '979'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '980'
+    expected_error:
+    - ConnectionError
+    reading: 45
+    sensor_type: 0
+-   connected: true
+    device_id: '981'
+    expected: 88
+    reading: 88
+    sensor_type: 0
+-   connected: true
+    device_id: '982'
+    expected_error:
+    - ValueError
+    reading: -55
+    sensor_type: 1
+-   connected: true
+    device_id: '983'
+    expected: 76
+    reading: 76
+    sensor_type: 0
+-   connected: true
+    device_id: '984'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '985'
+    expected_error:
+    - ConnectionError
+    reading: 11
+    sensor_type: 1
+-   connected: true
+    device_id: '986'
+    expected: 75
+    reading: 75
+    sensor_type: 1
+-   connected: false
+    device_id: '987'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '988'
+    expected: 124
+    reading: 124
+    sensor_type: 0
+-   connected: true
+    device_id: '989'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 1
+-   connected: false
+    device_id: '990'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '991'
+    expected_error:
+    - ValueError
+    reading: -64
+    sensor_type: 0
+-   connected: false
+    device_id: '992'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: 186
+    sensor_type: 1
+-   connected: false
+    device_id: '993'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '994'
+    expected: 111
+    reading: 111
+    sensor_type: 1
+-   connected: false
+    device_id: '995'
+    expected_error:
+    - TypeError
+    - ConnectionError
+    reading: INVALID
+    sensor_type: 1
+-   connected: true
+    device_id: '996'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: true
+    device_id: '997'
+    expected_error:
+    - TypeError
+    reading: INVALID
+    sensor_type: 0
+-   connected: false
+    device_id: '998'
+    expected_error:
+    - ValueError
+    - ConnectionError
+    reading: -51
+    sensor_type: 0
+-   connected: false
+    device_id: '999'
+    expected_error:
+    - ConnectionError
+    reading: 101
+    sensor_type: 0
